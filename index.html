@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LOGISTAFF | 運送業に特化した人材派遣</title>
+    <meta
+      name="description"
+      content="LOGISTAFFは運送業に特化した人材派遣会社です。経験豊富な30〜50代ドライバー向けに、大手案件や日勤・夜勤が選べる働き方をご提案します。"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://example.com/" />
+    <meta property="og:title" content="LOGISTAFF | 運送業に特化した人材派遣" />
+    <meta
+      property="og:description"
+      content="経験を活かして安定収入へ。LOGISTAFFは運送業に特化した人材派遣会社として、ドライバーの働きやすさを支援します。"
+    />
+    <meta property="og:image" content="https://example.com/assets/hero_v2.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="LOGISTAFF | 運送業に特化した人材派遣" />
+    <meta
+      name="twitter:description"
+      content="経験を活かして安定収入へ。LOGISTAFFは運送業に特化した人材派遣会社として、ドライバーの働きやすさを支援します。"
+    />
+    <meta name="twitter:image" content="https://example.com/assets/hero_v2.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Roboto+Condensed:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preload" as="image" href="assets/hero_v2.png?v=5" />
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+      :root {
+        color-scheme: light;
+      }
+      body {
+        margin: 0;
+        font-family: 'Noto Sans JP', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+        background-color: #f5f7fa;
+        color: #0b2545;
+      }
+      .site-header {
+        position: fixed;
+        inset: 0 0 auto;
+        z-index: 999;
+        width: 100%;
+        backdrop-filter: blur(8px);
+      }
+      .hero {
+        min-height: 78vh;
+      }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: 600;
+        border-radius: 999px;
+        text-decoration: none;
+      }
+    </style>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "LOGISTAFF株式会社",
+        "url": "https://example.com/",
+        "logo": "https://example.com/assets/hero_v2.png",
+        "sameAs": [
+          "https://line.me/R/ti/p/@yourid"
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+81-75-123-4567",
+          "contactType": "customer service",
+          "areaServed": "JP"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <div class="container site-header__inner">
+        <a href="#top" class="site-header__logo" aria-label="LOGISTAFFトップへ">
+          <span aria-hidden="true">LOGISTAFF</span>
+        </a>
+        <nav class="site-nav" aria-label="主要ナビゲーション">
+          <ul class="site-nav__list">
+            <li><a href="#features" data-scroll>特徴</a></li>
+            <li><a href="#jobs" data-scroll>求人</a></li>
+            <li><a href="#voices" data-scroll>声</a></li>
+            <li><a href="#about" data-scroll>会社情報</a></li>
+            <li><a href="#entry" data-scroll>登録</a></li>
+          </ul>
+        </nav>
+        <a
+          class="btn btn-primary site-header__cta"
+          href="https://line.me/R/ti/p/@yourid"
+          target="_blank"
+          rel="noopener"
+          aria-label="LINEで登録ページを開く"
+          data-track="header-line"
+        >
+          LINEで登録
+        </a>
+      </div>
+    </header>
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-heading">
+        <div class="hero__inner">
+          <h1 class="hero__title" id="hero-heading">走る力を、未来の力に。</h1>
+          <p class="hero__sub">あなたの経験が、社会を動かす。</p>
+          <div class="hero__ctas">
+            <a
+              class="btn btn-primary btn--lg"
+              href="https://line.me/R/ti/p/@yourid"
+              target="_blank"
+              rel="noopener"
+              aria-label="LINEで登録ページを開く"
+              data-track="hero-line"
+            >
+              LINEで登録
+            </a>
+            <a class="btn btn-secondary btn--lg" href="#jobs" data-scroll aria-label="求人セクションへ移動">
+              求人を探す
+            </a>
+          </div>
+          <div class="hero__chips">
+            <span class="chip">大手案件多数</span>
+            <span class="chip">日勤/夜勤選べる</span>
+            <span class="chip">即日面談OK</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--light" id="features" aria-labelledby="features-heading">
+        <div class="container">
+          <h2 id="features-heading">LOGISTAFFが選ばれる理由</h2>
+          <p class="section__lead">
+            現場を知るコーディネーターが、あなたに合った働き方を一緒に考えます。
+          </p>
+          <div class="features">
+            <article class="card feature-card">
+              <div class="feature-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" role="img" focusable="false">
+                  <path
+                    d="M8 32l8-16 8 6 8-14 8 12"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="4"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M8 38h32"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="4"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </div>
+              <h3 class="feature-card__title">働き方を選べる</h3>
+              <p class="feature-card__text">日勤・夜勤、地場・長距離など、ご家庭の事情に合わせて選べます。</p>
+            </article>
+            <article class="card feature-card">
+              <div class="feature-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" role="img" focusable="false">
+                  <path
+                    d="M12 20h24M12 30h24M14 10h20a6 6 0 0 1 6 6v20a6 6 0 0 1-6 6H14a6 6 0 0 1-6-6V16a6 6 0 0 1 6-6z"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="4"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <h3 class="feature-card__title">安定収入</h3>
+              <p class="feature-card__text">大手メーカー案件を中心に、長期で安定した収入が見込めます。</p>
+            </article>
+            <article class="card feature-card">
+              <div class="feature-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" role="img" focusable="false">
+                  <path
+                    d="M12 16h24M12 24h16M24 32h12M8 8h32v32H8z"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="4"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M18 36h12"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="4"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </div>
+              <h3 class="feature-card__title">カンタン登録</h3>
+              <p class="feature-card__text">LINEで完結。最短即日で面談し、スピーディーに就業をご案内します。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="jobs" aria-labelledby="jobs-heading">
+        <div class="container">
+          <h2 id="jobs-heading">求人ピックアップ</h2>
+          <p class="section__lead">経験を活かして働ける案件を厳選しました。</p>
+          <div class="jobs" role="list">
+            <article class="card job-card" role="listitem">
+              <figure class="job-card__media">
+                <img
+                  src="assets/images/job-1.jpg"
+                  alt="食品ルートの中型トラック求人の現場写真"
+                  loading="lazy"
+                />
+              </figure>
+              <div class="job-card__body">
+                <h3 class="job-card__title">【地場】中型トラック／食品ルート</h3>
+                <p class="job-card__salary">
+                  <span class="job-card__salary-label">月収例</span>
+                  <span class="job-card__salary-value" data-salary="316000">316,000円</span>
+                </p>
+                <ul class="job-card__meta">
+                  <li class="badge">京都市南区</li>
+                  <li class="badge">6:00〜15:00（日勤）</li>
+                </ul>
+                <a class="btn btn-ghost" href="#" aria-label="【地場】中型トラック／食品ルートの詳細を見る">
+                  詳細を見る
+                </a>
+              </div>
+            </article>
+
+            <article class="card job-card" role="listitem">
+              <figure class="job-card__media">
+                <img
+                  src="assets/images/job-2.jpg"
+                  alt="大型トラックのルート配送求人イメージ"
+                  loading="lazy"
+                />
+              </figure>
+              <div class="job-card__body">
+                <h3 class="job-card__title">大型／センター間輸送（夜勤）</h3>
+                <p class="job-card__salary">
+                  <span class="job-card__salary-label">月収例</span>
+                  <span class="job-card__salary-value" data-salary="368500">368,500円</span>
+                </p>
+                <ul class="job-card__meta">
+                  <li class="badge">大阪府枚方市</li>
+                  <li class="badge">20:00〜5:00（夜勤）</li>
+                </ul>
+                <a class="btn btn-ghost" href="#" aria-label="大型／センター間輸送（夜勤）の詳細を見る">
+                  詳細を見る
+                </a>
+              </div>
+            </article>
+
+            <article class="card job-card" role="listitem">
+              <figure class="job-card__media">
+                <img src="assets/images/job-3.jpg" alt="雑貨配送の求人写真" loading="lazy" />
+              </figure>
+              <div class="job-card__body">
+                <h3 class="job-card__title">4tドライバー／雑貨配送</h3>
+                <p class="job-card__salary">
+                  <span class="job-card__salary-label">月収例</span>
+                  <span class="job-card__salary-value" data-salary="298800">298,800円</span>
+                </p>
+                <ul class="job-card__meta">
+                  <li class="badge">滋賀県栗東市</li>
+                  <li class="badge">7:00〜16:00（日勤）</li>
+                </ul>
+                <a class="btn btn-ghost" href="#" aria-label="4tドライバー／雑貨配送の詳細を見る">
+                  詳細を見る
+                </a>
+              </div>
+            </article>
+
+            <article class="card job-card" role="listitem">
+              <figure class="job-card__media">
+                <img src="assets/images/job-4.jpg" alt="引越しサポートのトラック求人写真" loading="lazy" />
+              </figure>
+              <div class="job-card__body">
+                <h3 class="job-card__title">中型／引越しサポート便</h3>
+                <p class="job-card__salary">
+                  <span class="job-card__salary-label">月収例</span>
+                  <span class="job-card__salary-value" data-salary="284200">284,200円</span>
+                </p>
+                <ul class="job-card__meta">
+                  <li class="badge">兵庫県尼崎市</li>
+                  <li class="badge">8:00〜17:00（日勤）</li>
+                </ul>
+                <a class="btn btn-ghost" href="#" aria-label="中型／引越しサポート便の詳細を見る">
+                  詳細を見る
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--light" id="flow" aria-labelledby="flow-heading">
+        <div class="container">
+          <h2 id="flow-heading">登録から就業までの流れ</h2>
+          <ol class="flow">
+            <li class="flow__step">
+              <div class="flow__icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" role="img" focusable="false">
+                  <path
+                    d="M10 8h28v32H10z"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="4"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M18 16h12M18 24h12M18 32h8"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="4"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </div>
+              <div class="flow__content">
+                <h3>1. LINE登録</h3>
+                <p>公式アカウントを友だち追加いただき、簡単なプロフィールをご入力ください。</p>
+              </div>
+            </li>
+            <li class="flow__step">
+              <div class="flow__icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" role="img" focusable="false">
+                  <path
+                    d="M16 20a8 8 0 1 1 16 0 8 8 0 0 1-16 0zM10 38c2-6 8-10 14-10s12 4 14 10"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="4"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M36 16h6v12"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="4"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <div class="flow__content">
+                <h3>2. 希望条件ヒアリング</h3>
+                <p>担当コーディネーターが電話やチャットでご希望を伺います。</p>
+              </div>
+            </li>
+            <li class="flow__step">
+              <div class="flow__icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" role="img" focusable="false">
+                  <path
+                    d="M8 32l8-12 10 10 14-18"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="4"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M16 40h16"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="4"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </div>
+              <div class="flow__content">
+                <h3>3. お仕事提案</h3>
+                <p>ご希望に合う案件をご紹介。最短3日で就業開始が可能です。</p>
+              </div>
+            </li>
+          </ol>
+          <p class="flow__note">※ スケジュールにより前後する場合があります。</p>
+        </div>
+      </section>
+
+      <section class="section" id="voices" aria-labelledby="voices-heading">
+        <div class="container">
+          <h2 id="voices-heading">ドライバーの声</h2>
+          <div class="voices">
+            <article class="card voice">
+              <figure class="voice__avatar" aria-hidden="true">
+                <svg viewBox="0 0 96 96" role="img" focusable="false">
+                  <circle cx="48" cy="36" r="20" fill="#d9e3f8" />
+                  <path d="M20 82c4-16 16-24 28-24s24 8 28 24" fill="#b7c8e6" />
+                </svg>
+              </figure>
+              <div class="voice__content">
+                <div class="voice__stars" aria-hidden="true">
+                  <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+                </div>
+                <p class="voice__quote">「地場メインで家族との時間が増えました」</p>
+                <p class="voice__meta">45歳・中型／月収安定</p>
+              </div>
+            </article>
+            <article class="card voice">
+              <figure class="voice__avatar" aria-hidden="true">
+                <svg viewBox="0 0 96 96" role="img" focusable="false">
+                  <circle cx="48" cy="34" r="18" fill="#d9e3f8" />
+                  <path d="M18 82c4-18 18-26 30-26s26 8 30 26" fill="#b7c8e6" />
+                </svg>
+              </figure>
+              <div class="voice__content">
+                <div class="voice__stars" aria-hidden="true">
+                  <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">☆</span>
+                </div>
+                <p class="voice__quote">「LINEで登録後、翌日に面談できたのが良かった」</p>
+                <p class="voice__meta">38歳・大型／登録が簡単</p>
+              </div>
+            </article>
+            <article class="card voice">
+              <figure class="voice__avatar" aria-hidden="true">
+                <svg viewBox="0 0 96 96" role="img" focusable="false">
+                  <circle cx="48" cy="36" r="19" fill="#d9e3f8" />
+                  <path d="M22 82c4-17 16-25 26-25s22 8 26 25" fill="#b7c8e6" />
+                </svg>
+              </figure>
+              <div class="voice__content">
+                <div class="voice__stars" aria-hidden="true">
+                  <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+                </div>
+                <p class="voice__quote">「困った時にすぐ相談できるサポートが心強い」</p>
+                <p class="voice__meta">52歳・大型／フォロー体制</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--light" id="about" aria-labelledby="about-heading">
+        <div class="container">
+          <h2 id="about-heading">現場を知る派遣会社として</h2>
+          <div class="about">
+            <div class="about__mission">
+              <p>
+                LOGISTAFFは、ドライバーが安心して働ける環境づくりを支援する派遣会社です。現場経験のあるスタッフが、働く人と企業の双方に寄り添い最適なマッチングを実現します。
+              </p>
+              <blockquote class="about__message">
+                <p>「現場のリアルに寄り添い、無理のない働き方を提案します。」</p>
+                <cite>代表取締役　山田 太郎</cite>
+              </blockquote>
+            </div>
+            <div class="about__company">
+              <table class="about__table">
+                <tbody>
+                  <tr>
+                    <th scope="row">社名</th>
+                    <td>LOGISTAFF株式会社</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">所在地</th>
+                    <td>京都市下京区〇〇町100</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">許可番号</th>
+                    <td>派26-123456</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">TEL</th>
+                    <td>075-123-4567</td>
+                  </tr>
+                </tbody>
+              </table>
+              <a class="about__link" href="#" aria-label="企業の皆様向けページを見る">企業の皆様へ</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section cta-band" id="entry" aria-labelledby="entry-heading">
+        <div class="container cta-band__container">
+          <div>
+            <h2 id="entry-heading">登録はカンタン30秒</h2>
+            <p>スマホひとつで完結。まずは公式LINEからご相談ください。</p>
+          </div>
+          <a
+            class="btn btn-primary btn--xl"
+            href="https://line.me/R/ti/p/@yourid"
+            target="_blank"
+            rel="noopener"
+            aria-label="LINEで登録ページを開く"
+            data-track="band-line"
+          >
+            LINEで登録
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__container">
+        <div class="footer__branding">
+          <span class="footer__logo">LOGISTAFF</span>
+          <small class="footer__copy">© <span data-year></span> LOGISTAFF Inc.</small>
+        </div>
+        <ul class="footer__links">
+          <li><a href="#">プライバシーポリシー</a></li>
+          <li><a href="#">労働者派遣法に基づく情報公開</a></li>
+        </ul>
+      </div>
+    </footer>
+
+    <script src="main.js" defer></script>
+  </body>
+</html>
